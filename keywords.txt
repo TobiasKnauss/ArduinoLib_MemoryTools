@@ -5,7 +5,6 @@
 #######################################
 # Datatypes (KEYWORD1)
 #######################################
-ByteOrder	KEYWORD1
 Memory	KEYWORD1
 
 #######################################
@@ -13,8 +12,6 @@ Memory	KEYWORD1
 #######################################
 
 DeleteObject	KEYWORD2
-
-Invert	KEYWORD2
 
 Allocate	KEYWORD2
 CheckAreasOverlap	KEYWORD2

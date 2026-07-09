@@ -1,5 +1,4 @@
 #include "MemoryTools.h"
-#include "MemoryTools_ByteOrder.h"
 #include "MemoryTools_Memory.h"
 
 using namespace MemoryTools;
@@ -25,16 +24,6 @@ void setup ()
 {
   CTest* pTest = new CTest ();
   DeleteObject (pTest);
-
-  //--------------------------------------------------------------------
-
-  ByteOrder::Invert (m_ValueI16);
-
-  ByteOrder::Invert (m_ValueUI16);
-
-  ByteOrder::Invert (m_ValueI32);
-
-  ByteOrder::Invert (m_ValueUI32);
 
   //--------------------------------------------------------------------
 
