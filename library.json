@@ -1,0 +1,20 @@
+{
+  "name": "MemoryTools",
+  "version": "0.5.0",
+  "description": "Auxiliary methods for allocating and manipulating memory.",
+  "keywords": ["Arduino", "memory", "allocate", "delete", "print"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TobiasKnauss/ArduinoLib_MemoryTools"
+  },
+  "authors": [
+    {
+      "name": "Tobias Knauss",
+      "email": "tobias.knauss@web.de"
+    }
+  ],
+  "license": "MIT",
+  "frameworks": "arduino",
+  "platforms": "atmelavr",
+  "headers": "MemoryTools.h"
+}

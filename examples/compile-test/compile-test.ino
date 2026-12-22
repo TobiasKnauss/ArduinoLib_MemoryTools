@@ -1,7 +1,4 @@
 #include "MemoryTools.h"
-#include "MemoryTools_Memory.h"
-
-using namespace MemoryTools;
 
 class CTest
 {
@@ -23,18 +20,18 @@ int32_t   m_ValueI32  = 0;
 void setup ()
 {
   CTest* pTest = new CTest ();
-  DeleteObject (pTest);
+  MemoryTools::DeleteObject (pTest);
 
   //--------------------------------------------------------------------
 
-  Memory::Allocate (m_pArray1, m_Length1, m_DefaultValue);
+  MemoryTools::Allocate (m_pArray1, m_Length1, m_DefaultValue);
 
-  Memory::CheckAreasOverlap (m_pArray1, m_Length1, m_pArray2, m_Length2);
+  MemoryTools::CheckAreasOverlap (m_pArray1, m_Length1, m_pArray2, m_Length2);
 
-  Memory::Print   (         m_pArray1, m_Length1);
-  Memory::Print   (&Serial, m_pArray1, m_Length1);
-  Memory::PrintLn (         m_pArray1, m_Length1);
-  Memory::PrintLn (&Serial, m_pArray1, m_Length1);
+  MemoryTools::Print   (         m_pArray1, m_Length1);
+  MemoryTools::Print   (&Serial, m_pArray1, m_Length1);
+  MemoryTools::PrintLn (         m_pArray1, m_Length1);
+  MemoryTools::PrintLn (&Serial, m_pArray1, m_Length1);
 }
 
 void loop ()

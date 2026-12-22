@@ -5,16 +5,17 @@
 #######################################
 # Datatypes (KEYWORD1)
 #######################################
-Memory	KEYWORD1
+
+MemoryTools	KEYWORD1
 
 #######################################
 # Methods and Functions (KEYWORD2)
 #######################################
 
-DeleteObject	KEYWORD2
 
 Allocate	KEYWORD2
 CheckAreasOverlap	KEYWORD2
+DeleteObject	KEYWORD2
 Print	KEYWORD2
 PrintLn	KEYWORD2
 
