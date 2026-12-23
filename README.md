@@ -1,5 +1,10 @@
 # Arduino Library "MemoryTools"
 
+## WARNING
+**This library depends on changes in the ArduinoCore API that have not been released yet!\
+These changes are available in the Github repository https://github.com/TobiasKnauss/ArduinoCore-API. \
+A pull request https://github.com/arduino/ArduinoCore-API/pull/271 is waiting for review.**
+
 ## Source
 This library is available at [Github repository][Github_MemoryTools] and [PlatformIO registry][PlatformIO_MemoryTools].
 
