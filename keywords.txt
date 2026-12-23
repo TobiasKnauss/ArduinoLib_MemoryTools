@@ -12,7 +12,6 @@ MemoryTools	KEYWORD1
 # Methods and Functions (KEYWORD2)
 #######################################
 
-
 Allocate	KEYWORD2
 CheckAreasOverlap	KEYWORD2
 DeleteObject	KEYWORD2

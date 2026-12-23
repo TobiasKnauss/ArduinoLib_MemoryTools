@@ -12,11 +12,6 @@ uint8_t*    m_pArray2 = nullptr;
 uint16_t    m_Length1 = 0;
 uint16_t    m_Length2 = 0;
 
-uint16_t  m_ValueUI16 = 0;
-int16_t   m_ValueI16  = 0;
-uint32_t  m_ValueUI32 = 0;
-int32_t   m_ValueI32  = 0;
-
 void setup ()
 {
   CTest* pTest = new CTest ();
